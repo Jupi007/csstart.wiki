@@ -12,6 +12,8 @@ $options: (
 
 # Usage
 
+Add the `Tag` class to create a Tag:
+
 ```
 <span class="Tag">Tag</span>
 ```
