@@ -61,7 +61,7 @@ Light Buttons always follow default dark theme components colors. You can use it
 
 ### Dark Buttons
 
-Dark Buttons always follow default light theme components colors You can use it on a light background:
+Dark Buttons always follow default light theme components colors. You can use it on a light background:
 
 ```
 <span class="Button-dark">Dark button</span>
