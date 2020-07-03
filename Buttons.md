@@ -1,6 +1,7 @@
 # Enable Button component
 
-Buttons depend on Tags component, so you need to enable them.
+Buttons depend on Tags component, so you also need to enable them.
+
 Into **config/_config.scss**, set:
 
 ```
