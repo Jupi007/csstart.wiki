@@ -5,7 +5,7 @@ Into **config/_config.scss**, set:
 ```
 $options: (
     …
-    'tag': true,
+    'tags': true,
     …
 );
 ```
