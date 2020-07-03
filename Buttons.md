@@ -1,0 +1,100 @@
+# Enable Button component
+
+Buttons depend on Tags component, so you need to enable them.
+Into **config/_config.scss**, set:
+
+```
+$options: (
+    …
+    'tags': true,
+    'buttons': true, // Need tags enable
+    …
+);
+```
+
+# Usage
+
+Add the `Button` class to create a Button:
+
+```
+<span class="Button">Button</span>
+```
+
+## Color variants
+
+If you use the default components variants, Buttons come with these ones:
+
+```
+<span class="Button-success">Success button</span>
+<span class="Button-info">Info button</span>
+<span class="Button-warning">Warning button</span>
+<span class="Button-danger">Danger button</span>
+
+<span class="Button-red">Red button</span>
+<span class="Button-orange">Orange button</span>
+<span class="Button-yellow">Yellow button</span>
+<span class="Button-green">Green button</span>
+<span class="Button-blue">Blue button</span>
+<span class="Button-light-blue">Light blue button</span>
+<span class="Button-purple">Purple button</span>
+<span class="Button-brown">Brown button</span>
+```
+
+## Special variants
+
+Buttons also come with some special variants which are particularly useful in a light/dark theme context.
+
+### Light Buttons
+
+Light Buttons always follow default dark theme components colors:
+
+```
+<span class="Button-light">Light button</span>
+```
+
+### Dark Buttons
+
+Dark Buttons always follow default light theme components colors:
+
+```
+<span class="Button-dark">Dark button</span>
+```
+
+### Inverted Buttons
+
+Inverted Buttons follow default colors of the reverse theme (ex: it use dark theme colors on light context):
+
+```
+<span class="Button-inverted">Inverted button</span>
+```
+
+### Ghost Buttons
+
+Ghost Buttons has a transparent background but are the same size as other Buttons:
+
+```
+<span class="Button-ghost">Ghost button</span>
+```
+
+## Wired option
+
+You can create wired buttons by adding `--wired` class option on **all** variants:
+
+```
+<span class="Button--wired">Wired button</span>
+<span class="Button-success--wired">Wired success button</span>
+<span class="Button-info--wired">Wired info button</span>
+<span class="Button-warning--wired">Wired warning button</span>
+<span class="Button-danger--wired">Wired danger button</span>
+```
+
+## Sizing
+
+You can resize a Button by adding a size class option:
+
+```
+<span class="Button--xs">Extra small button</span>
+<span class="Button--s">Small button</span>
+<span class="Button">Button</span>
+<span class="Button--l">Large button</span>
+<span class="Button--xl">Extra large button</span>
