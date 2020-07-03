@@ -22,6 +22,8 @@ Add the `Button` class to create a Button:
 ```
 <span class="Button">Button</span>
 ```
+![Default light button](https://raw.githubusercontent.com/wiki/Jupiter007-43/csstart/images/buttons/default-button-light-theme.png)
+![Default dark button](https://raw.githubusercontent.com/wiki/Jupiter007-43/csstart/images/buttons/default-button-dark-theme.png)
 
 ## Color variants
 
@@ -42,6 +44,7 @@ If you use the default components variants, Buttons come with these ones:
 <span class="Button-purple">Purple button</span>
 <span class="Button-brown">Brown button</span>
 ```
+![Buttons variants](https://raw.githubusercontent.com/wiki/Jupiter007-43/csstart/images/buttons/buttons-variants.png)
 
 ## Special variants
 
@@ -49,23 +52,25 @@ Buttons also come with some special variants which are particularly useful in a 
 
 ### Light Buttons
 
-Light Buttons always follow default dark theme components colors:
+Light Buttons always follow default dark theme components colors. You can use it on a dark background:
 
 ```
 <span class="Button-light">Light button</span>
 ```
+![Light button](https://raw.githubusercontent.com/wiki/Jupiter007-43/csstart/images/buttons/default-button-dark-theme.png)
 
 ### Dark Buttons
 
-Dark Buttons always follow default light theme components colors:
+Dark Buttons always follow default light theme components colors You can use it on a light background:
 
 ```
 <span class="Button-dark">Dark button</span>
 ```
+![Dark button](https://raw.githubusercontent.com/wiki/Jupiter007-43/csstart/images/buttons/default-button-light-theme.png)
 
 ### Inverted Buttons
 
-Inverted Buttons follow default colors of the reverse theme (ex: it use dark theme colors on light context):
+Inverted Buttons follow default colors of the reverse theme (ex: it use dark theme colors on light context). You can use it as a child of a component which follow theme color:
 
 ```
 <span class="Button-inverted">Inverted button</span>
