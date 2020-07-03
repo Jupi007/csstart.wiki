@@ -1,6 +1,6 @@
 # Enable Button component
 
-Buttons depend on [Tags](https://github.com/Jupiter007-43/csstart/wiki/Tags) component, so you also need to enable them.
+Buttons depend on [Tag](https://github.com/Jupiter007-43/csstart/wiki/Tags) component, so you also need to enable them.
 
 Into **config/_config.scss**, set:
 
