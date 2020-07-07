@@ -1,4 +1,5 @@
 # Components
 
+* [Alerts](https://github.com/Jupiter007-43/csstart/wiki/Alerts)
 * [Tags](https://github.com/Jupiter007-43/csstart/wiki/Tags)
 * [Buttons](https://github.com/Jupiter007-43/csstart/wiki/Buttons)
