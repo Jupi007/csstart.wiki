@@ -47,7 +47,7 @@ If you use the default components variants, Buttons come with these ones:
 
 ## Special variants
 
-Buttons also come with some special variants which are particularly useful in a light/dark theme context.
+Button also comes with some special variants which are particularly useful in a light/dark theme context.
 
 ### Light Button
 

@@ -42,7 +42,7 @@ If you use the default components variants, Alerts come with these ones:
 
 ## Special variants
 
-Alerts also come with some special variants which are particularly useful in a light/dark theme context.
+Alert also comes with some special variants which are particularly useful in a light/dark theme context.
 
 ### Light Alert
 

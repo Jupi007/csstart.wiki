@@ -42,7 +42,7 @@ If you use the default components variants, Tags come with these ones:
 
 ## Special variants
 
-Tags also come with some special variants which are particularly useful in a light/dark theme context.
+Tag also comes with some special variants which are particularly useful in a light/dark theme context.
 
 ### Light Tag
 
