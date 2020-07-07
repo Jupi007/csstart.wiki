@@ -21,6 +21,15 @@ Add the `figure` class on a \<figure\> element to styling it:
 </figure>
 ```
 
+Or add the `Afb` class to the parent element for defining an auto formatting bloc and styling all children:
+```
+<div class="Afb">
+    <figure>
+        ....
+    </figure>
+</div>
+```
+
 ## Light variant
 
 Images often look better on a dark background, so this component isn't dynamic. However, you can add the `-light` option to create a figure with a light background:
