@@ -1,6 +1,6 @@
 Use the Tag component for count and labeling.
 
-# Enable Tag component
+# Enable the Tag component
 
 Into **config/_config.scss**, set:
 

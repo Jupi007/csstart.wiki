@@ -1,6 +1,6 @@
 Use the Button component to interact with the user with a graphical control element.
 
-# Enable Button component
+# Enable the Button component
 
 Buttons depend on [Tag](https://github.com/Jupiter007-43/csstart/wiki/Tags) component, so you also need to enable it.
 

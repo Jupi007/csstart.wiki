@@ -1,6 +1,6 @@
 Use the Alert component for send feedback messages to users.
 
-# Enable Alert component
+# Enable the Alert component
 
 Into **config/_config.scss**, set:
 

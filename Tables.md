@@ -1,6 +1,6 @@
 Use the Table component to styling HTML <table> elements.
 
-# Enable Table component
+# Enable the Table component
 
 Into **config/_config.scss**, set:
 
