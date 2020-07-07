@@ -1,4 +1,4 @@
-Use the Table component to styling HTML <table> elements.
+Use the Table component to styling HTML \<table\> elements.
 
 # Enable the Table component
 
