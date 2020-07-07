@@ -63,3 +63,25 @@ Inverted Table follow default colors of the reverse theme (ex: it use dark theme
     ...
 </table>
 ```
+
+## Options
+
+### Slim Table
+
+Add the `--slim` option to reduce cells padding:
+
+```
+<table class="Table--slim">
+    ...
+</table>
+```
+
+### Fixed Table layout
+
+Add the `--fixed` option to set the layout algorithm to fixed (default auto):
+
+```
+<table class="Table--fixed">
+    ...
+</table>
+```
