@@ -2,7 +2,7 @@ Use the Button component to interact with the user with a graphical control elem
 
 # Enable Button component
 
-Buttons depend on [Tag](https://github.com/Jupiter007-43/csstart/wiki/Tags) component, so you also need to enable them.
+Buttons depend on [Tag](https://github.com/Jupiter007-43/csstart/wiki/Tags) component, so you also need to enable it.
 
 Into **config/_config.scss**, set:
 
@@ -49,33 +49,33 @@ If you use the default components variants, Buttons come with these ones:
 
 Buttons also come with some special variants which are particularly useful in a light/dark theme context.
 
-### Light Buttons
+### Light Button
 
-Light Buttons always follow default dark theme components colors. You can use it on a dark background:
+Light Button always follow default dark theme components colors. You can use it on a dark background:
 
 ```
 <span class="Button-light">Light button</span>
 ```
 
-### Dark Buttons
+### Dark Button
 
-Dark Buttons always follow default light theme components colors. You can use it on a light background:
+Dark Button always follow default light theme components colors. You can use it on a light background:
 
 ```
 <span class="Button-dark">Dark button</span>
 ```
 
-### Inverted Buttons
+### Inverted Button
 
-Inverted Buttons follow default colors of the reverse theme (ex: it use dark theme colors on light context). You can use it as a child of a component which follow theme color:
+Inverted Button follow default colors of the reverse theme (ex: it use dark theme colors on light context). You can use it as a child of a component which follow theme color:
 
 ```
 <span class="Button-inverted">Inverted button</span>
 ```
 
-### Ghost Buttons
+### Ghost Button
 
-Ghost Buttons has a transparent background but are the same size as other Buttons:
+Ghost Button has a transparent background but are the same size as other Buttons:
 
 ```
 <span class="Button-ghost">Ghost button</span>

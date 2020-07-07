@@ -44,33 +44,33 @@ If you use the default components variants, Tags come with these ones:
 
 Tags also come with some special variants which are particularly useful in a light/dark theme context.
 
-### Light Tags
+### Light Tag
 
-Light Tags always follow default dark theme components colors. You can use it on a dark background:
+Light Tag always follow default dark theme components colors. You can use it on a dark background:
 
 ```
 <span class="Tag-light">Light tag</span>
 ```
 
-### Dark Tags
+### Dark Tag
 
-Dark Tags always follow default light theme components colors. You can use it on a light background:
+Dark Tag always follow default light theme components colors. You can use it on a light background:
 
 ```
 <span class="Tag-dark">Dark tag</span>
 ```
 
-### Inverted Tags
+### Inverted Tag
 
-Inverted Tags follow default colors of the reverse theme (ex: it use dark theme colors on light context):
+Inverted Tag follow default colors of the reverse theme (ex: it use dark theme colors on light context). You can use it as a child of a component which follow theme color
 
 ```
 <span class="Tag-inverted">Inverted tag</span>
 ```
 
-### Ghost Tags
+### Ghost Tag
 
-Ghost Tags has a transparent background but are the same size as other Tags. You can use it as a child of a component which follow theme color:
+Ghost Tag has a transparent background but are the same size as other Tags:
 
 ```
 <span class="Tag-ghost">Ghost tag</span>
