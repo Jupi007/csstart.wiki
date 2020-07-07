@@ -44,7 +44,6 @@ If you use the default components variants, Buttons come with these ones:
 <span class="Button-purple">Purple button</span>
 <span class="Button-brown">Brown button</span>
 ```
-![Buttons variants](https://raw.githubusercontent.com/wiki/Jupiter007-43/csstart/images/buttons/buttons-variants.png)
 
 ## Special variants
 
@@ -57,7 +56,6 @@ Light Buttons always follow default dark theme components colors. You can use it
 ```
 <span class="Button-light">Light button</span>
 ```
-![Light button](https://raw.githubusercontent.com/wiki/Jupiter007-43/csstart/images/buttons/default-button-dark-theme.png)
 
 ### Dark Buttons
 
@@ -66,7 +64,6 @@ Dark Buttons always follow default light theme components colors. You can use it
 ```
 <span class="Button-dark">Dark button</span>
 ```
-![Dark button](https://raw.githubusercontent.com/wiki/Jupiter007-43/csstart/images/buttons/default-button-light-theme.png)
 
 ### Inverted Buttons
 
