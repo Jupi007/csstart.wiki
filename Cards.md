@@ -57,7 +57,7 @@ Add a full-width image to a Card by insert an img HTML element with the `card-fi
 
 ```
 <div class="Card">
-    <img src="img.jpg" alt="An image into a Card" class="card-figure" />
+    <img src="..." alt="..." class="card-figure" />
     <div class="card-body">
         ...
     </div>
