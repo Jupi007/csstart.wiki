@@ -5,3 +5,4 @@
 * [Buttons](https://github.com/Jupiter007-43/csstart/wiki/Buttons)
 * [Tables](https://github.com/Jupiter007-43/csstart/wiki/Tables)
 * [Figures](https://github.com/Jupiter007-43/csstart/wiki/Figures)
+* [Blockquotes](https://github.com/Jupiter007-43/csstart/wiki/Blockquotes)
