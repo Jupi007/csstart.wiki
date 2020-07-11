@@ -36,7 +36,7 @@ Table comes with some special variants which are particularly useful in a light/
 
 ### Light Table
 
-Light Table always follow default dark theme components colors. You can use it on a dark background:
+Light Table always follow default light theme table colors:
 
 ```
 <table class="Table-light">
@@ -46,7 +46,7 @@ Light Table always follow default dark theme components colors. You can use it o
 
 ### Dark Table
 
-Dark Table always follow default light theme components colors. You can use it on a light background:
+Dark Table always follow default light theme table colors:
 
 ```
 <table class="Table-dark">

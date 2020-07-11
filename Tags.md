@@ -46,18 +46,18 @@ Tag also comes with some special variants which are particularly useful in a lig
 
 ### Light Tag
 
-Light Tag always follow default dark theme components colors. You can use it on a dark background:
+Light Tag always follow default light theme components colors:
 
 ```
-<span class="Tag-light">Light tag</span>
+<span class="Tag-light">Light theme tag</span>
 ```
 
 ### Dark Tag
 
-Dark Tag always follow default light theme components colors. You can use it on a light background:
+Dark Tag always follow default dark theme components colors:
 
 ```
-<span class="Tag-dark">Dark tag</span>
+<span class="Tag-dark">Dark theme tag</span>
 ```
 
 ### Inverted Tag

@@ -47,7 +47,7 @@ Blockquote comes with some special variants which are particularly useful in a l
 
 ### Light Blockquote
 
-Light Blockquote always follow default light theme components colors. You can use it on a light background:
+Light Blockquote always follow default light theme components colors:
 
 ```
 <blockquote class="Blockquote-light">
@@ -57,7 +57,7 @@ Light Blockquote always follow default light theme components colors. You can us
 
 ### Dark Blockquote
 
-Dark Blockquote always follow default dark theme components colors. You can use it on a dark background:
+Dark Blockquote always follow default dark theme components colors:
 
 ```
 <blockquote class="Blockquote-dark">

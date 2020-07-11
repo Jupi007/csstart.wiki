@@ -46,18 +46,18 @@ Alert also comes with some special variants which are particularly useful in a l
 
 ### Light Alert
 
-Light Alert always follow default dark theme components colors. You can use it on a dark background:
+Light Alert always follow default light theme components colors:
 
 ```
-<span class="Alert-light">Light alert</span>
+<span class="Alert-light">Light theme alert</span>
 ```
 
 ### Dark Alert
 
-Dark Alert always follow default light theme components colors. You can use it on a light background:
+Dark Alert always follow default dark theme components colors:
 
 ```
-<span class="Alert-dark">Dark alert</span>
+<span class="Alert-dark">Dark theme alert</span>
 ```
 
 ### Inverted Alert

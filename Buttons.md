@@ -51,18 +51,18 @@ Button also comes with some special variants which are particularly useful in a 
 
 ### Light Button
 
-Light Button always follow default dark theme components colors. You can use it on a dark background:
+Light Button always follow default light theme components colors:
 
 ```
-<span class="Button-light">Light button</span>
+<span class="Button-light">Light theme button</span>
 ```
 
 ### Dark Button
 
-Dark Button always follow default light theme components colors. You can use it on a light background:
+Dark Button always follow default dark theme components colors:
 
 ```
-<span class="Button-dark">Dark button</span>
+<span class="Button-dark">Dark theme button</span>
 ```
 
 ### Inverted Button
