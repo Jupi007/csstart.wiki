@@ -9,8 +9,8 @@ Into **config/_config.scss**, set:
 ```
 $options: (
     …
-    'tags': true,
-    'buttons': true, // Need tags enable
+    'tag': true,
+    'button': true, // Need tags enable
     …
 );
 ```

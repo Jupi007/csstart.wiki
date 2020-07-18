@@ -7,7 +7,7 @@ Into **config/_config.scss**, set:
 ```
 $options: (
     …
-    'cards': true,
+    'card': true,
     …
 );
 ```

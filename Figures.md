@@ -7,7 +7,7 @@ Into **config/_config.scss**, set:
 ```
 $options: (
     …
-    'figures': true,
+    'figure': true,
     …
 );
 ```
