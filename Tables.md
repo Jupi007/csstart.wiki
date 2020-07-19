@@ -85,3 +85,31 @@ Add the `--fixed` option to set the layout algorithm to fixed (default auto):
     ...
 </table>
 ```
+
+## Optional features
+
+### Row highlighting on hover
+
+If this feature is enable, each row of the table's body will be highlighted when the user's cursor hover it.
+To enable it, into **config/_config.scss**, set:
+
+```
+$options: (
+    …
+    'table-hover': true,
+    …
+);
+```
+
+### Zebra rows
+
+If this feature is enable, the background colour of every other line will be highlighted to improve readability.
+To enable it, into **config/_config.scss**, set:
+
+```
+$options: (
+    …
+    'table-zebra': true,
+    …
+);
+```
