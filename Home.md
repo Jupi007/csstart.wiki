@@ -1,3 +1,3 @@
 Welcome to the CSStart wiki!
 
-⚠ This doc is still work in progress...
+⚠ This doc is outdated (before 0.7.0 release).
